@@ -1,5 +1,5 @@
 
-const API_BASE_URL = "https://secure-note-app-g5ak.onrender.com";
+const API_BASE_URL = "https://secure-note-app-g5ak.onrender.com/api";
 
 export const apiRequest = async (endpoint, options = {}) => {
     const token = localStorage.getItem("token");
